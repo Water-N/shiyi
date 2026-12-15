@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+  <key>NSLocationWhenInUseUsageDescription</key><string>用于展示你附近的天气。只在你开启天气时获取大致位置，不后台定位。</string>
+  <key>NSLocationDefaultAccuracyReduced</key><true/>
+  <key>NSLocalNetworkUsageDescription</key><string>连接食宜助手，为你解答饮食搭配问题。</string>
+  <key>ShiyiAssistantServiceURL</key><string>$(SHIYI_ASSISTANT_SERVICE_URL)</string>
+  <key>NSAppTransportSecurity</key><dict><key>NSAllowsLocalNetworking</key><true/></dict>
+  <key>UILaunchScreen</key><dict><key>UIColorName</key><string>LaunchBackground</string></dict>
+  <key>UIAppFonts</key><array><string>ShiyiLaunchSerif-Light.ttf</string></array>
+</dict></plist>

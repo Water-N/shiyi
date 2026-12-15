@@ -1,0 +1,36 @@
+HowToCook contributors / The Unlicense
+https://github.com/Anduin2017/HowToCook
+
+This is free and unencumbered software released into the public domain.
+
+Anyone is free to copy, modify, publish, use, compile, sell, or
+distribute this software, either in source code form or as a compiled
+binary, for any purpose, commercial or non-commercial, and by any
+means.
+
+In jurisdictions that recognize copyright laws, the author or authors
+of this software dedicate any and all copyright interest in the
+software to the public domain. We make this dedication for the benefit
+of the public at large and to the detriment of our heirs and
+successors. We intend this dedication to be an overt act of
+relinquishment in perpetuity of all present and future rights to this
+software under copyright law.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR
+OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
+OTHER DEALINGS IN THE SOFTWARE.
+
+For more information, please refer to <https://unlicense.org>
+
+USDA FoodData Central, SR Legacy: CC0 1.0; public domain.
+https://fdc.nal.usda.gov/api-guide/
+
+食宜配方经过单人份标准化与调整。未使用原项目照片；营养由食材生重与USDA数据计算，价格参考与假设逐项列明。
+天气（0.5.0）
+天气数据来源：Open-Meteo，https://open-meteo.com/，CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。当前状态来自气象模型，不是手机传感器实测。
+仅在用户开启后查询大致位置；坐标取整到 0.1 度，不持久保存，不与饮食或 AI 会话合并。服务可能记录请求，隐私说明：https://open-meteo.com/en/terms。
+此示例使用 Open-Meteo 的非商业免费接口。其他用途请先核对服务条款。
